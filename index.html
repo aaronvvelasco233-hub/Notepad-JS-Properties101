@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Notepad — JS Properties</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app">
+<header>
+<input id="title" class="title" placeholder="Untitled note" />
+<button class="btn" id="newBtn" title="New note (Ctrl+N)">New</button>
+<button class="btn" id="importBtn" title="Open .txt (Ctrl+O)">Open</button>
+<button class="btn btn-primary" id="saveBtn" title="Save (Ctrl+S)">Save</button>
+<button class="btn" id="downloadBtn" title="Download .txt">Download</button>
+<button class="btn" id="themeBtn" title="Toggle theme (Ctrl+J)">Theme</button>
+</header>
+
+
+<div class="layout">
+<section class="editorWrap">
+<div class="toolbar">
+<span class="chip">Chars: <strong id="charCount">0</strong></span>
+<span class="chip">Words: <strong id="wordCount">0</strong></span>
+<span class="chip">Lines: <strong id="lineCount">1</strong></span>
+<span class="chip">Selected: <strong id="selCount">0</strong></span>
+<span class="chip">Cursor: <strong id="cursorPos">1:1</strong></span>
+<span class="chip">Last saved: <strong id="lastSaved">—</strong></span>
+</div>
+<textarea id="editor" placeholder="Start typing…"></textarea>
+<div class="footer-hint">Shortcuts: <span class="kbd">Ctrl/⌘+S</span> save · <span class="kbd">Ctrl/⌘+N</span> new · <span class="kbd">Ctrl/⌘+O</span> open · <span class="kbd">Ctrl/⌘+J</span> theme</div>
+</section>
+
+
+<aside class="side">
+<h3>Note Properties</h3>
+<div class="props">
+<div class="k">Title</div><div class="v" id="pTitle">Untitled note</div>
+<div class="k">Created</div><div class="v" id="pCreated">—</div>
+<div class="k">Updated</div><div class="v" id="pUpdated">—</div>
+<div class="k">Approx. size</div><div class="v" id="pSize">0 bytes</div>
+<div class="k">Words</div><div class="v" id="pWords">0</div>
+<div class="k">Characters</div><div class="v" id="pChars">0</div>
+<div class="k">Lines</div><div class="v" id="pLines">1</div>
+</div>
+<div class="divider"></div>
+<label class="toggle"><input type="checkbox" id="autoSaveChk" checked /> Enable autosave</label>
+</aside>
+</div>
+</div>
+
+
+<input id="fileInput" type="file" accept=".txt,.md,.text" class="hidden" />
+<div id="toast" class="toast" role="status" aria-live="polite">Saved</div>
+
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
